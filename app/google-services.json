@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "850708624703",
+    "project_id": "prak12pam",
+    "storage_bucket": "prak12pam.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:850708624703:android:bbb63813d77a5bbdc4cf8a",
+        "android_client_info": {
+          "package_name": "com.example.firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVuVLrHSjGbsCjkEPtHIavx0qlcYj9Ovc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
