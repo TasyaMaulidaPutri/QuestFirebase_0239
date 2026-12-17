@@ -43,8 +43,8 @@ class FirebaseRepositorySiswa : RepositorySiswa {
 
     override suspend fun getSatuSiswa(id: Long): Siswa? {
         return try {
-            val query = colllection.whereEqualTo("id", id).get().await()
-            query.documents.firstOrNull.let { doc ->
+            val query = collection.whereEqualTo("id", id).get().await()
+            query.documents.firstOrNull()?.let { doc ->
                 Siswa(
                     id = doc.getLong("id")?.toLong() ?: 0,
                     nama = doc.getString("nama") ?: "",
@@ -53,10 +53,11 @@ class FirebaseRepositorySiswa : RepositorySiswa {
                 )
             }
         } catch (e: Exception) {
-            println("Gagal baca data siswa : ${e.message}")
             null
         }
     }
+
+
 
 
 
