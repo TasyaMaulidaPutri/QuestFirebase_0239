@@ -11,6 +11,11 @@ import com.example.firebase.view.EntrySiswaScreen
 import com.example.firebase.view.route.DestinasiDetail
 import com.example.firebase.view.route.DestinasiEntry
 import com.example.firebase.view.route.DestinasiHome
+import androidx.navigation.NavType
+import androidx.navigation.navArgument
+import com.example.firebase.view.DetailSiswaScreen
+import com.example.firebase.view.EditSiswaScreen
+import com.example.firebase.view.route.DestinasiEdit
 
 @Composable
 fun DataSiswaApp(
@@ -48,5 +53,18 @@ fun HostNavigasi(
                 }
             )
         }
+
+        composable(
+            DestinasiDetail.routeWithArgs,
+            arguments = listOf(
+                navArgument(DestinasiDetail.itemIdArg) {
+                    type = NavType.StringType
+                }
+            )
+        ) {
+
+        }
+
+
     }
 }
